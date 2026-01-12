@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Journey Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background: #f9f9f9;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+    }
+
+    .form-box input {
+      padding: 6px;
+      margin-right: 8px;
+    }
+
+    button {
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: white;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #eee;
+    }
+
+    .active {
+      color: green;
+      font-weight: bold;
+    }
+
+    .emergency {
+      color: red;
+      font-weight: bold;
+    }
+
+    .completed {
+      color: blue;
+      font-weight: bold;
+    }
+
+    .latest {
+      background-color: #fff6cc;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>🚶 Journey Dashboard</h2>
+
+  <div class="form-box">
+    <input id="from" placeholder="Start Location">
+    <input id="to" placeholder="Destination">
+    <input id="time" type="number" placeholder="Timeout (min)">
+    <button onclick="startJourney()">Start Journey</button>
+    <button onclick="logout()">Logout</button>
+    <button onclick="clearJourneys()">Clear History</button>
+
+  </div>
+
+  <h3>Journey History</h3>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>From</th>
+        <th>To</th>
+        <th>Status</th>
+        <th>Timeout (min)</th>
+      </tr>
+    </thead>
+    <tbody id="journeyTable"></tbody>
+  </table>
+  <h3>Journey Map</h3>
+
+<iframe
+  id="map"
+  width="100%"
+  height="300"
+  style="border:0;"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+
+  <script src="js/journey.js"></script>
+
+</body>
+</html>
