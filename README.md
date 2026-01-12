@@ -1,4 +1,4 @@
-# SafeJourney – Women Safety Journey Tracking System
+# SafeJourney –Journey Tracking System
 
 SafeJourney is a full-stack web application designed to enhance personal safety during travel by tracking user journeys and triggering emergency alerts when a journey exceeds a predefined time limit.
 
